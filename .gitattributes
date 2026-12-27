@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.step -diff -merge -text
+*.png binary
